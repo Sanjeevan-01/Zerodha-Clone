@@ -1,0 +1,24 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build files
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+# Unrelated downloaded files
+frontend/public/media/Badge - LeetCode.html
+frontend/public/media/Badge - LeetCode_files/
+frontend/public/media/NEET (UG) - 2026.pdf
